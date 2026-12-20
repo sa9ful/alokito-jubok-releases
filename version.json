@@ -1,8 +1,8 @@
 {
- "versionCode": 5,
- "versionName": "1.0.5",
- "apk": "AlokitoJubok-1.0.5.apk",
- "sha256": "cc57177d3cfb738b98bad135db068682becc2d9494d9bc33f897f093ffb70052",
- "notes": "ব্যালেন্স দেখার অ্যানিমেশন, পেজ বদলের ঝলকানি বন্ধ",
- "date": "2026-11-13"
+ "versionCode": 8,
+ "versionName": "1.0.8",
+ "apk": "AlokitoJubok-1.0.8.apk",
+ "sha256": "39a09a4c42bda439e53177d6e01618f33348e670fae100b5cd20b8d23ad570a8",
+ "notes": "নতুন সবুজ ইসলামী ডিজাইন, পদভিত্তিক লগইন, বাংলা ও ইংরেজি, সেটিংসে আপডেট বাটন",
+ "date": "2026-12-20"
 }
